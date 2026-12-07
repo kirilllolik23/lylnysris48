@@ -28,7 +28,7 @@
 const int PORT=4444;
 enum ChannelType { CH_MAIN=0, CH_AUDIO=1, CH_DEVLIST=2, CH_DIALOG=3, CH_PROCLIST=4, CH_FILE=5 };
 
-static const char* DEFAULT_SERVER_IP = "94.28.233.146";
+static const char* DEFAULT_SERVER_IP = "26.30.0.147";
 
 static std::string GetUserProfileDir(){
     const char* up = getenv("USERPROFILE");
